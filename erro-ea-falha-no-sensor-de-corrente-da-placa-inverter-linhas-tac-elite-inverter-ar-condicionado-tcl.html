@@ -3,54 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Código EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) em Ar Condicionado TCL: Sintoma, Causa e Solução</title>
-    <meta name="description" content="Veja o que significa o código EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) no Ar Condicionado TCL, principais causas e passos práticos de verificação e troca de peça.">
+    <title>Erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) em Ar Condicionado TCL: Sintoma, Causa e Como Resolver</title>
+    <meta name="description" content="Entenda o erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) no Ar Condicionado TCL: Condensadora bloqueia partida imediatamente exibindo EA. Veja causas prováveis, passos de verificação e peça associada.">
     <link rel="canonical" href="https://portal-erros-eletro.vercel.app/erro-ea-falha-no-sensor-de-corrente-da-placa-inverter-linhas-tac-elite-inverter-ar-condicionado-tcl.html">
     <style>
-        :root { --cor-primaria: #0056b3; --cor-fundo: #f4f7f6; }
-        body { font-family: system-ui, sans-serif; line-height: 1.6; color: #333; background: var(--cor-fundo); margin: 0; padding: 20px; }
-        .container { max-width: 820px; margin: auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
-        h1 { color: var(--cor-primaria); border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        .box { background: #fff8e1; padding: 15px; margin: 20px 0; border-radius: 4px; border-left: 4px solid #f0ad4e; }
-        .passos { background: #f8f9fa; padding: 20px; border-radius: 4px; border-left: 4px solid var(--cor-primaria); }
-        .cta { display: block; text-align: center; background: #ff9900; color: #000; padding: 15px; text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 25px; }
-        .relacoes { margin-top: 28px; padding-top: 16px; border-top: 1px solid #eee; }
+        :root { --primaria: #0056b3; --fundo: #f4f7f6; --borda: #e2e8f0; }
+        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; color: #1e293b; background: var(--fundo); margin: 0; padding: 20px; }
+        .container { max-width: 820px; margin: auto; background: #fff; padding: 28px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+        h1 { color: var(--primaria); font-size: 1.65rem; border-bottom: 2px solid #eef2f6; padding-bottom: 10px; margin-top: 8px; }
+        h2 { color: #0f172a; font-size: 1.2rem; margin-top: 24px; }
+        .resumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 16px 0; }
+        .card { background: #f8fafc; border: 1px solid var(--borda); border-radius: 8px; padding: 12px 14px; }
+        .card small { display: block; color: #64748b; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+        .sintoma { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 14px 16px; border-radius: 6px; margin: 16px 0; }
+        .bloco { background: #f8fafc; border-left: 4px solid var(--primaria); padding: 16px 18px; border-radius: 6px; margin: 14px 0; }
+        .nota { font-size: 0.94rem; color: #334155; background: #f1f5f9; padding: 12px 14px; border-radius: 6px; margin-top: 10px; }
+        details { border: 1px solid var(--borda); border-radius: 8px; padding: 12px 14px; margin: 10px 0; background: #fff; }
+        summary { font-weight: 600; cursor: pointer; color: #0f172a; }
+        details p { margin: 10px 0 0; color: #334155; }
+        .cta { display: block; text-align: center; background: #ff9900; color: #111827; padding: 14px 18px; text-decoration: none; font-weight: 700; border-radius: 8px; margin-top: 22px; }
+        .relacoes { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--borda); }
         .relacoes ul { padding-left: 20px; }
-        a { color: var(--cor-primaria); text-decoration: none; }
+        a { color: var(--primaria); text-decoration: none; }
         a:hover { text-decoration: underline; }
     </style>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Como resolver o erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) no Ar Condicionado TCL?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Causa provável: Resistor Shunt ou circuito detector de corrente defeituoso na placa eletrônica externa.. Passos iniciais: 1) Desligar disjuntor por 10 minutos para descarga capacitiva e reiniciar o sistema. 2) Substituir a placa eletrônica principal da unidade externa (PCI Inverter)."
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como resolver o erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) no Ar Condicionado TCL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Causa provável: Resistor Shunt ou circuito detector de corrente defeituoso na placa eletrônica externa. Passos iniciais: 1) Desligar disjuntor por 10 minutos para descarga capacitiva e reiniciar o sistema. 2) Substituir a placa eletrônica principal da unidade externa (PCI Inverter)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual peça costuma estar ligada ao erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) do Ar Condicionado TCL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O componente frequentemente associado é: Placa Inverter externa. Antes de condenar a placa eletrônica, vale revisar conectores oxidados, umidade no compartimento e estabilidade da rede elétrica."
+          }
         }
-      }]
+      ]
     }
     </script>
 </head>
 <body>
     <main class="container">
-        <p><a href="index.html">← Voltar ao diretório</a></p>
+        <p><a href="index.html">← Voltar ao diretório de erros</a></p>
         <h1>Erro EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter) — Ar Condicionado TCL</h1>
-        <div class="box"><strong>Sintoma observado:</strong> Condensadora bloqueia partida imediatamente exibindo EA.</div>
-        <h2>Causa Provável</h2>
+
+        <div class="resumo">
+            <div class="card"><small>Equipamento</small><strong>Ar Condicionado — TCL</strong></div>
+            <div class="card"><small>Código exibido</small><strong>EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter)</strong></div>
+            <div class="card"><small>Componente principal</small><strong>Placa Inverter externa</strong></div>
+        </div>
+
+        <div class="sintoma">
+            <strong>Sintoma observado:</strong> Condensadora bloqueia partida imediatamente exibindo EA.
+        </div>
+
+        <h2>Causa Provável e Diagnóstico</h2>
         <p>Resistor Shunt ou circuito detector de corrente defeituoso na placa eletrônica externa.</p>
-        <h2>Passos de Verificação e Diagnóstico</h2>
-        <div class="passos">
+        <p class="nota"><strong>Contexto do componente (Placa Inverter externa):</strong> Foco em alimentação elétrica, comunicação entre placas e proteção contra surtos/umidade. Antes de condenar a placa eletrônica, vale revisar conectores oxidados, umidade no compartimento e estabilidade da rede elétrica.</p>
+
+        <h2>Checklist Rápido Antes de Intervir</h2>
+        <div class="bloco">
+            <ul>
+                <li>Desligue o disjuntor dedicado por alguns minutos e religue para observar se o código retorna.</li>
+                <li>Verifique limpeza dos filtros de ar da evaporadora e livre circulação na unidade externa.</li>
+                <li>Observe se há ruído anormal, falha de ventilação ou interrupção no ciclo de refrigeração/aquecimento.</li>
+            </ul>
+        </div>
+
+        <h2>Passos de Verificação e Manutenção</h2>
+        <div class="bloco">
             <ol>
                 <li>Desligar disjuntor por 10 minutos para descarga capacitiva e reiniciar o sistema.</li>
                 <li>Substituir a placa eletrônica principal da unidade externa (PCI Inverter).</li>
             </ol>
         </div>
-        <h2>Componente Relacionado</h2>
-        <p>Caso a verificação indique falha no componente, confira a peça compatível: <strong>Placa Inverter externa</strong> (desligue o aparelho da tomada antes de qualquer manuseio).</p>
-        <a href="https://www.amazon.com.br/s?k=placa+inverter+externa&tag=pendente-20" class="cta" rel="nofollow sponsored" target="_blank">🛒 Ver opções de Placa Inverter externa</a>
+        <p class="nota"><strong>Impacto e segurança:</strong> Operar com erro ativo pode manter o compressor parado ou reduzir drasticamente a troca térmica do ambiente. Trabalhos na unidade externa ou interligação elétrica exigem desligamento completo do disjuntor.</p>
+
+        <a href="https://www.amazon.com.br/s?k=placa+inverter+externa&tag=pendente-20" class="cta" rel="nofollow sponsored" target="_blank">🛒 Buscar Placa Inverter externa</a>
+
+        <h2>Perguntas Frequentes</h2>
+        <details>
+            <summary>Posso continuar usando o Ar Condicionado TCL com o código EA (Falha no Sensor de Corrente da Placa Inverter - Linhas Tac / Elite Inverter)?</summary>
+            <p>Operar com erro ativo pode manter o compressor parado ou reduzir drasticamente a troca térmica do ambiente. Se o alerta persistir após os testes básicos, avalie com calma para evitar danos maiores ao equipamento.</p>
+        </details>
+        <details>
+            <summary>O que verificar antes de comprar Placa Inverter externa?</summary>
+            <p>Confirme o modelo exato da etiqueta do seu Ar Condicionado TCL, revise conexões/chicotes e verifique se os passos anteriores eliminam a falha. Antes de condenar a placa eletrônica, vale revisar conectores oxidados, umidade no compartimento e estabilidade da rede elétrica.</p>
+        </details>
+
         <section class="relacoes">
             <h2>Outros códigos de Ar Condicionado TCL</h2>
             <ul>
